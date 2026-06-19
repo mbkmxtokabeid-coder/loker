@@ -5,6 +5,15 @@
     <header class="bg-green-600 py-16 px-4 text-center">
         <h1 class="text-4xl md:text-5xl font-black text-white mb-4 tracking-wide">Bergabunglah Bersama Tim Tokabe.id</h1>
         
+        <!-- Tombol Profil Perusahaan & Deskripsi Menarik (Mencolok) -->
+        <p class="text-green-100 text-base md:text-lg max-w-2xl mx-auto mb-6 font-medium">
+            Temukan peluang karir terbaik dan berkembang bersama kami. Pelajari lebih lanjut mengenai visi, misi, dan ekosistem bisnis Tokabe.
+        </p>
+        <div class="flex justify-center mb-8">
+            <a href="https://tokabe.id/" target="_blank" class="bg-white hover:bg-gray-100 text-green-700 font-extrabold px-6 py-3 rounded-2xl transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center gap-2 text-sm md:text-base border border-white">
+                <i data-lucide="globe" class="w-5 h-5 text-green-600"></i> Kunjungi Profil Perusahaan
+            </a>
+        </div>
 
         <!-- Form Cek Status Lamaran -->
         <div class="max-w-xl mx-auto bg-green-700/40 p-2 rounded-2xl backdrop-blur-sm border border-green-500/30">

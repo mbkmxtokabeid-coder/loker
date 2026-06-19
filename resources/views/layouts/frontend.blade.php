@@ -104,6 +104,11 @@
         <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-500">
             <a href="/" class="text-gray-900 border-b-2 border-green-600 pb-1">Lowongan</a>
             
+            <!-- Link Profil Perusahaan (Tombol Mencolok) -->
+            <a href="https://tokabe.id/" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold transition-all flex items-center gap-1.5 px-4 py-2 rounded-xl shadow-sm hover:shadow-md transform hover:-translate-y-0.5 duration-200">
+                <i data-lucide="globe" class="w-4 h-4"></i> Profil Perusahaan
+            </a>
+
             <!-- Link Kebijakan Privasi -->
             <a href="{{ route('privacy') }}" class="hover:text-green-600 transition-colors">Kebijakan Privasi</a>
             
@@ -125,7 +130,9 @@
             
             <!-- Logo di footer -->
             <div class="flex items-center justify-center gap-2 mb-4 md:mb-0">
-                <img src="{{ asset('tokabe teks hitam.png') }}" alt="Logo Tokabe.id" class="h-6 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer">
+                <a href="https://tokabe.id/" target="_blank">
+                    <img src="{{ asset('tokabe teks hitam.png') }}" alt="Logo Tokabe.id" class="h-6 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer">
+                </a>
             </div>
             
             <!-- Copyright otomatis tahun sekarang -->
@@ -135,6 +142,8 @@
             
             <!-- Link Bantuan Tambahan di Footer -->
             <div class="mt-4 md:mt-0 flex items-center justify-center gap-4 text-sm text-gray-400 font-medium">
+                <a href="https://tokabe.id/" target="_blank" class="hover:text-green-600 transition-colors flex items-center gap-1"><i data-lucide="globe" class="w-3.5 h-3.5"></i> Profil Perusahaan</a>
+                <span>•</span>
                 <a href="{{ route('privacy') }}" class="hover:text-green-600 transition-colors">Kebijakan Privasi</a>
                 <span>•</span>
                 <a href="mailto:loker@tokabe.id" class="hover:text-green-600 transition-colors flex items-center gap-1"><i data-lucide="mail" class="w-3.5 h-3.5"></i> loker@tokabe.id</a>
